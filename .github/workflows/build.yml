@@ -2,6 +2,8 @@ name: Crea APK Bruco Lettore
 on:
   push:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -34,3 +36,10 @@ jobs:
         with:
           name: BrucoLettore
           path: BrucoLettore.apk
+      - name: Salva l'APK nel ramo bruco-apk
+        run: |
+          mkdir /tmp/out && cp BrucoLettore.apk /tmp/out/
+          cd /tmp/out && git init -q && git checkout -q -b bruco-apk
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com add BrucoLettore.apk
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "APK Bruco Lettore"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" bruco-apk
