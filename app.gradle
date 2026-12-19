@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'it.nunzia.brucolettore'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'it.nunzia.brucolettore'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        firma {
+            storeFile file('brucolettore.keystore')
+            storePassword 'brucolettore'
+            keyAlias 'bruco'
+            keyPassword 'brucolettore'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.firma
+        }
+        debug {
+            signingConfig signingConfigs.firma
+        }
+    }
+    aaptOptions { noCompress 'html' }
+}

@@ -1,0 +1,36 @@
+name: Crea APK Bruco Lettore
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sistema i file nelle cartelle giuste
+        run: |
+          if [ ! -d app ]; then
+            P=app/src/main
+            mkdir -p $P/java/it/nunzia/brucolettore $P/assets $P/res/drawable $P/res/mipmap-anydpi-v26
+            mv app.gradle app/build.gradle
+            mv AndroidManifest.xml $P/
+            mv MainActivity.java $P/java/it/nunzia/brucolettore/
+            mv index.html $P/assets/
+            mv brucolettore.keystore app/
+            mv ic_launcher.xml $P/res/mipmap-anydpi-v26/
+            mv ic_sfondo.xml ic_bruco.xml $P/res/drawable/
+          fi
+          find . -path ./.git -prune -o -type f -print
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - run: gradle assembleRelease
+      - run: cp app/build/outputs/apk/release/app-release.apk BrucoLettore.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BrucoLettore
+          path: BrucoLettore.apk
