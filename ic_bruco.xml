@@ -3,16 +3,16 @@
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
     <!-- tessera-libro sotto il bruco -->
-    <path android:fillColor="#ECE3CC" android:pathData="M30,66h48a4,4 0 0 1 4,4v10a4,4 0 0 1 -4,4h-48a4,4 0 0 1 -4,-4v-10a4,4 0 0 1 4,-4z"/>
+    <path android:fillColor="#FFF4C7" android:pathData="M30,66h48a4,4 0 0 1 4,4v10a4,4 0 0 1 -4,4h-48a4,4 0 0 1 -4,-4v-10a4,4 0 0 1 4,-4z"/>
     <!-- corpo -->
-    <path android:fillColor="#7CB342" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
+    <path android:fillColor="#5FD02A" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
         android:pathData="M28,62m-9,0a9,9 0 1,0 18,0a9,9 0 1,0 -18,0"/>
-    <path android:fillColor="#8BC34A" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
+    <path android:fillColor="#A4E81F" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
         android:pathData="M42,60m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0"/>
-    <path android:fillColor="#7CB342" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
+    <path android:fillColor="#5FD02A" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
         android:pathData="M56,58m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0"/>
     <!-- testa -->
-    <path android:fillColor="#9CCC65" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
+    <path android:fillColor="#B4F02C" android:strokeColor="#3E6B1F" android:strokeWidth="1.5"
         android:pathData="M70,46m-16,0a16,16 0 1,0 32,0a16,16 0 1,0 -32,0"/>
     <!-- occhiali -->
     <path android:fillColor="#FFFFFF" android:strokeColor="#2A2118" android:strokeWidth="1.8"
@@ -26,5 +26,5 @@
     <path android:strokeColor="#2A2118" android:strokeWidth="2" android:strokeLineCap="round"
         android:pathData="M63,52Q70,58 77,52"/>
     <!-- berretto -->
-    <path android:fillColor="#D6A441" android:pathData="M57,32L83,32L80,26L60,26Z"/>
+    <path android:fillColor="#FF3D7F" android:pathData="M57,32L83,32L80,26L60,26Z"/>
 </vector>
