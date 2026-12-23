@@ -16,11 +16,11 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         Window w = getWindow();
-        w.setStatusBarColor(Color.parseColor("#16302a"));
-        w.setNavigationBarColor(Color.parseColor("#16302a"));
+        w.setStatusBarColor(Color.parseColor("#00594f"));
+        w.setNavigationBarColor(Color.parseColor("#00594f"));
 
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#16302a"));
+        web.setBackgroundColor(Color.parseColor("#00594f"));
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);          // salva record e partita
